@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — BigCat Creative Studio | Let's Roar</title>
+  <meta name="description" content="Get in touch with BigCat Creative Studio for branding, design and web projects. We'll be in touch within 2–3 working days." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/core.css" />
+  <link rel="stylesheet" href="assets/css/pages.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <a class="nav__logo" href="index.html" aria-label="BigCat Creative Studio — home">
+      <img src="assets/img/lion.png" alt="" /><span>BIGCAT<sup>®</sup></span>
+    </a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="work.html">Work</a>
+      <a href="studio.html">Studio</a>
+      <a href="services.html">Services</a>
+      <a class="btn" href="contact.html">Contact
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>
+      </a>
+    </nav>
+    <button class="nav__toggle" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="page-hero section">
+      <div class="container">
+        <div class="page-hero__kicker">
+          <span class="mono mono--orange">(01)</span>
+          <span class="mono">Hyderabad, India · Worldwide</span>
+        </div>
+        <h1>Let's <span class="hl">roar!</span></h1>
+        <p class="page-hero__sub">We're excited to hear about your project. Share your details and we'll be in touch within 2–3 working days.</p>
+      </div>
+    </section>
+
+    <!-- CONTACT GRID -->
+    <section class="section" style="padding-top:0;">
+      <div class="container">
+        <div class="contact-grid">
+
+          <!-- Info column -->
+          <div class="contact-info">
+            <div class="contact-detail">
+              <span class="mono mono--orange">Email us directly</span>
+              <a href="mailto:hi@bigcatcreativestudio.com" class="btn btn--orange" style="display:inline-flex;margin-top:.6rem;">
+                hi@bigcatcreativestudio.com
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" width="16"><path d="M7 17 17 7M8 7h9v9"/></svg>
+              </a>
+            </div>
+
+            <div class="contact-detail">
+              <span class="mono mono--ink">Studio</span>
+              <p>Hyderabad, India</p>
+              <p style="color:var(--muted);font-size:.9rem;">Available for projects worldwide.</p>
+            </div>
+
+            <div class="contact-detail">
+              <span class="mono mono--ink">Watch our work</span>
+              <a href="https://www.youtube.com/@bigcatcreativestudio" target="_blank" rel="noopener" class="btn" style="margin-top:.6rem;display:inline-flex;">
+                YouTube Channel
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" width="16"><path d="M7 17 17 7M8 7h9v9"/></svg>
+              </a>
+            </div>
+
+            <div class="contact-detail">
+              <span class="mono mono--ink">Response time</span>
+              <p>We reply within <strong>2–3 working days.</strong></p>
+            </div>
+
+            <div style="margin-top:auto;padding-top:2rem;border-top:1px solid var(--line);">
+              <p style="font-family:var(--font-mono);font-size:.72rem;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);">BigCat Creative Studio</p>
+              <p style="font-size:.9rem;color:var(--muted);margin-top:.4rem;">Branding · Production · Web</p>
+            </div>
+          </div>
+
+          <!-- Form column -->
+          <div class="contact-form-wrap">
+            <!--
+              OWNER SETUP: Replace "REPLACE_WITH_FORM_ID" below with your Formspree form ID.
+              Get one free at https://formspree.io — create a form and copy the ID (e.g. xpzgdkqv).
+              Your endpoint will look like: action="https://formspree.io/f/xpzgdkqv"
+            -->
+            <form class="contact-form" action="https://formspree.io/f/REPLACE_WITH_FORM_ID" method="POST" novalidate>
+              <div class="form-field">
+                <label for="name">Your name</label>
+                <input type="text" id="name" name="name" placeholder="Jane Smith" autocomplete="name" required />
+              </div>
+
+              <div class="form-field">
+                <label for="email">Email address</label>
+                <input type="email" id="email" name="email" placeholder="jane@company.com" autocomplete="email" required />
+              </div>
+
+              <div class="form-field">
+                <label for="project-type">Project type</label>
+                <select id="project-type" name="project_type" required>
+                  <option value="" disabled selected>Select a discipline</option>
+                  <option value="branding">Branding &amp; Identity</option>
+                  <option value="packaging">Packaging Design</option>
+                  <option value="film">Ad Film / Corporate Film</option>
+                  <option value="photography">Photography &amp; Art Direction</option>
+                  <option value="web">Website / UI Design</option>
+                  <option value="campaign">Campaign Creatives</option>
+                  <option value="other">Something else</option>
+                </select>
+              </div>
+
+              <div class="form-field">
+                <label for="message">Tell us about your project</label>
+                <textarea id="message" name="message" placeholder="What's the project? What do you need? Any timelines or budget in mind?" required></textarea>
+              </div>
+
+              <!-- Honeypot for spam -->
+              <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" />
+
+              <div class="form-submit">
+                <button type="submit" class="btn btn--orange">
+                  Send message
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>
+                </button>
+              </div>
+              <p class="form-note">Or email directly: <a href="mailto:hi@bigcatcreativestudio.com" style="color:var(--orange);">hi@bigcatcreativestudio.com</a></p>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- TICKER -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker__track"><span>Let's roar</span><span>Start a project</span><span>Branding</span><span>Creative Production</span><span>Web</span><span>Let's roar</span><span>Start a project</span><span>Branding</span><span>Creative Production</span><span>Web</span></div>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__col">
+          <p class="footer__lead">Let's make something that <span class="text-orange">roars.</span></p>
+        </div>
+        <div class="footer__col">
+          <h4>Menu</h4>
+          <ul><li><a href="work.html">Work</a></li><li><a href="studio.html">Studio</a></li><li><a href="services.html">Services</a></li><li><a href="contact.html">Contact</a></li></ul>
+        </div>
+        <div class="footer__col">
+          <h4>Social</h4>
+          <ul><li><a href="#" rel="noopener">Instagram</a></li><li><a href="https://www.youtube.com/@bigcatcreativestudio" target="_blank" rel="noopener">YouTube</a></li><li><a href="#" rel="noopener">LinkedIn</a></li></ul>
+        </div>
+        <div class="footer__col">
+          <h4>Studio</h4>
+          <ul><li>Hyderabad, India</li><li><a href="mailto:hi@bigcatcreativestudio.com">hi@bigcatcreativestudio.com</a></li></ul>
+        </div>
+      </div>
+      <div class="footer__wordmark">BIGCAT<sup>®</sup></div>
+      <div class="footer__bottom">
+        <span>© <span data-year>2026</span> BigCat Creative Studio</span>
+        <span>Branding · Production · Web</span>
+        <span>Crafted with a roar</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
